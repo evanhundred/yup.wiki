@@ -4,7 +4,7 @@ linkto.yelp-clone.com
 
 ### Yelp Clone
 
-* MVP List
+* [MVP List](https://github.com/evanhundred/yelp-clone/wiki/MVP-List)
 * Schema
 * Frontend Routes
 * Backend Routes
