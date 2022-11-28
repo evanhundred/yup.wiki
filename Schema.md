@@ -24,7 +24,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `has_one owner optional: true`
++ `has_one owner, optional: true`
 + `has_many reviews`
 
 ## `reviews`
