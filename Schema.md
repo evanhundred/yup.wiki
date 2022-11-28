@@ -27,7 +27,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 `owner_id` references `users`
-+ `has_one owner, optional: true`
++ `belongs_to owner, optional: true`
 + `has_many reviews`
 
 ## `reviews`
