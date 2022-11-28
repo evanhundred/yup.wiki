@@ -33,7 +33,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `rating`          | integer   | not null.                      |
+| `rating`          | integer   | not null                       |
 | `body`            | string    | not null                       |         
 | `author_id`       | bigint    | not null, indexed, foreign key |
 | `business_id`     | bigint    | not null, indexed, foreign key |
