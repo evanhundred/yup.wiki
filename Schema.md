@@ -22,10 +22,11 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `name`            | string    | not null                  |
-| `owner_id`        | bigint    |                           |        
+| `owner_id`        | bigint    | indexed, foreign key      |        
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+`owner_id` references `users`
 + `has_one owner, optional: true`
 + `has_many reviews`
 
