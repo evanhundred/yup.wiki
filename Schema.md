@@ -21,7 +21,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `name`            | string    | not null.                 |        
+| `name`            | string    | not null                  |
+| `owner_id`        | bigint    |                           |        
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
