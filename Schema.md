@@ -29,6 +29,7 @@
 `owner_id` references `users`
 + `belongs_to owner, optional: true`
 + `has_many reviews`
++ `has_many reviewers, through: reviews, source: author`
 
 ## `reviews`
 | column name       | data type | details                        |
