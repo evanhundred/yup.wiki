@@ -16,7 +16,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews`
-+ `has_many businesses, optional: true`
++ `has_many businesses`
 
 ## `businesses`
 | column name       | data type | details                   |
