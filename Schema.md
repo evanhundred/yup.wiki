@@ -23,6 +23,9 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `name`            | string    | not null                  |
+| `address`         | string    |                           |
+| `phone`           | string    |                           |
+| `image_url`       | string    |                           |
 | `owner_id`        | bigint    | indexed, foreign key      |        
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
