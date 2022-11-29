@@ -54,7 +54,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
     reviewForm: ["Review body cannot be blank"],
   },
   session: { currentUserId: 33 }
