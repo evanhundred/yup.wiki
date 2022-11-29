@@ -7,6 +7,7 @@
 | `name`            | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |
 | `image_url`       | string    |                           |         
+| `review_ids`      | array     |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -26,6 +27,7 @@
 | `address`         | string    |                           |
 | `phone`           | string    |                           |
 | `image_url`       | string    |                           |
+| `review_ids`      | array     |                           |
 | `owner_id`        | bigint    | indexed, foreign key      |        
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
