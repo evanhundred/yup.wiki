@@ -5,13 +5,15 @@
       42: {
         id: 42,
         name: "Sally M.",
-        email: "em2627@hotmail.com"       
+        email: "em2627@hotmail.com",
+        review_ids: [1]
       },
       2: {
         id: 2,
         name: "Franklin P.",
         email: "cyberbob@aol.com"  
-        img_url: "https://i.makeagif.com/media/7-27-2015/LVRs4-.gif"
+        img_url: "https://i.makeagif.com/media/7-27-2015/LVRs4-.gif",
+        review_ids: [2]
       }
     },
     businesses: {
@@ -23,13 +25,15 @@
       2: {
         id: 2,
         name: "Kennedy Fried Chicken",
-        img_url: "https://media-cdn.tripadvisor.com/media/photo-s/0e/b7/d6/35/the-location.jpg"
+        img_url: "https://media-cdn.tripadvisor.com/media/photo-s/0e/b7/d6/35/the-location.jpg",
+        review_ids: [2]
       },
       22: {
         id: 22,
         name: "John's Discount Tires",
         phone: "555-312-2132",
         owner_id: 3
+        review_ids: [1]
       }
     },
     reviews: {
