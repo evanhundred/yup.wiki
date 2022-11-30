@@ -1,0 +1,24 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/home`
+  + `SearchForm`
+  + `Feature`
+    + `ChirpIndexItem`
++ `/businesses/:businessId`
+  + `BusinessShow`
++ `/businesses/new`
+  + `BusinessForm`
++ `/users/:userId`
+  + `UserShow`
+    + `ProfileComponent`
+    + `Feed`
+      + `FeedItem`
++ `/reviews/:reviewId/new`
+  + `ReviewForm`
++ `/reviews/:reviewId/edit`
+  + `ReviewForm`
