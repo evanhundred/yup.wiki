@@ -7,5 +7,5 @@ linkto.yelp-clone.com
 * [MVP List](https://github.com/evanhundred/yelp-clone/wiki/MVP-List)
 * [Schema](https://github.com/evanhundred/yelp-clone/wiki/Schema)
 * [Sample State](https://github.com/evanhundred/yelp-clone/wiki/Sample-State)
-* Frontend Routes
+* [Frontend Routes](https://github.com/evanhundred/yelp-clone/wiki/Frontend-Routes)
 * Backend Routes
