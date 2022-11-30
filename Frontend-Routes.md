@@ -8,7 +8,6 @@
 + `/home`
   + `SearchForm`
   + `Feature`
-    + `ChirpIndexItem`
 + `/businesses/:businessId`
   + `BusinessShow`
 + `/businesses/new`
