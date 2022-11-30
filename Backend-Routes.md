@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `SHOW /api/users/:id` - returns user profile and home
++ `GET /api/users/:id` - show user profile and home
 + `POST /api/users` - sign up
 
 ### `session`
@@ -16,7 +16,7 @@
 
 ### `businesses`
 + `GET /api/businesses` - returns relevant businesses (filtered by `data`/`params`)
-+ `GET /api/business/:id` - returns business
++ `GET /api/business/:id` - show business
 + `POST /api/business` - create a business
 + `PATCH /api/businesses/:id` - edit a business
 + `DELETE /api/businesses/:id` - remove a business
