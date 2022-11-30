@@ -18,8 +18,8 @@
 + `GET /api/businesses` - returns relevant businesses (filtered by `data`/`params`)
 + `GET /api/business/:id` - returns business
 + `POST /api/business` - create a business
-+ `PATCH /api/chirps/:id` - edit a business
-+ `DELETE /api/chirps/:id` - remove a business
++ `PATCH /api/businesses/:id` - edit a business
++ `DELETE /api/businesses/:id` - remove a business
 
 ### `reviews`
 + `POST /api/reviews` - create a review of a business
