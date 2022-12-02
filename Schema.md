@@ -6,7 +6,6 @@
 | `id`              | bigint    | not null, primary key     |
 | `name`            | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |        
-| `review_ids`      | array     |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
