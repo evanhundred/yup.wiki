@@ -4,9 +4,9 @@ Yelp Clone is a business listings site, where each business has an associated pa
 
 1. App is hosted (12/05/22, 1 day)
 2. User Authentication works: sign in/out, create/delete user, demo user (12/07/22, 2 days)
-  * users can sign up, sign in, log out
-  * users can use a demo login for quick site access
-  * certain features are only usable by logged in users (leaving ratings and reviews)
+   * users can sign up, sign in, log out
+   * users can use a demo login for quick site access
+   * certain features are only usable by logged in users (leaving ratings and reviews)
 
 3. Business Page (12/09/22, 2 days)
   + Business page displays a header photo, business info and description, and user ratings and reviews
