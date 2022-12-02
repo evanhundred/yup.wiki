@@ -5,8 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `name`            | string    | not null, indexed         |
-| `email`           | string    | not null, indexed, unique |
-| `image_url`       | string    |                           |         
+| `email`           | string    | not null, indexed, unique |        
 | `review_ids`      | array     |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -26,13 +25,12 @@
 | `name`            | string    | not null                  |
 | `address`         | string    |                           |
 | `phone`           | string    |                           |
-| `image_url`       | string    |                           |
-| `review_ids`      | array     |                           |
 | `owner_id`        | bigint    | indexed, foreign key      |        
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-`owner_id` references `users`
++ `owner_id` references `users`
++ index on `owner_id`
 + `belongs_to owner, optional: true`
 + `has_many reviews`
 + `has_many reviewers, through: reviews, source: author`
