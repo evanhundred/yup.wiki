@@ -52,7 +52,7 @@
            user_id: 42,
            business_id: 2,
            rating: 4,
-           body: "Delicous cheese fries are tasty."
+           body: "Delicious cheese fries are tasty."
         }
     }
   },
@@ -62,7 +62,7 @@
   },
   errors: {
     login: ["Incorrect email/password combination"],
-    reviewForm: ["Review body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"]
   },
   session: { currentUserId: 33 }
 }
